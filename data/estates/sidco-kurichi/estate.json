@@ -1,0 +1,13 @@
+{
+  "id": "sidco-kurichi",
+  "name": "SIDCO Industrial Estate, Kurichi (Coimbatore)",
+  "bbox": [76.9542, 10.9142, 76.9652, 10.9252],
+  "synthetic": false,
+  "description": "Government industrial estate of about 88 acres, 7 km from Coimbatore town. Bounding box is centred on the location given by the Tamil Nadu Pollution Control Board (10\u00b055'11\" N, 76\u00b057'35\" E); adjust it to the estate boundary after the first fetch.",
+  "composite_start": "2026-01-01",
+  "composite_end": "2026-04-30",
+  "min_building_confidence": 0.7,
+  "specific_yield_kwh_per_kwp": null,
+  "specific_yield_source": null,
+  "notes": []
+}
